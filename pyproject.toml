@@ -30,7 +30,7 @@ dev = [
     "ipykernel>=7",
     "nbclient>=0.10",
     "nbformat>=5.10",
-    "lefthook==2.2.2",
+    "lefthook==2.2.4",
     "pytest>=9.1",
     "pytest-cov>=7.1",
     "pytest-regressions>=2.11",
